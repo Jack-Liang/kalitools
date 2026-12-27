@@ -43,4 +43,4 @@ Status: Packets sent #8
 ```
 
   [1]: http://code.google.com/p/intrace/
-  [2]: http://git.kali.org/gitweb/?p=packages/intrace.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/intrace

@@ -121,4 +121,4 @@ Waiting for more commands....
 ```
 
   [1]: http://sourceforge.net/projects/dnmap/
-  [2]: http://git.kali.org/gitweb/?p=packages/dnmap.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/dnmap

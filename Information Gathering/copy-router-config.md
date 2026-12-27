@@ -72,4 +72,4 @@ root@kali:~# merge-router-config.pl 192.168.1.1 192.168.1.15 private
 
 
   [1]: http://www.offensive-security.com/
-  [2]: http://git.kali.org/gitweb/?p=packages/copy-router-config.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/copy-router-config

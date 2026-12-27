@@ -279,6 +279,6 @@ root@kali:~# dnsrecon -d harvard.edu -D /usr/share/wordlists/dnsmap.txt  -t std 
 
 
   [1]: https://github.com/darkoperator/dnsrecon
-  [2]: http://git.kali.org/gitweb/?p=packages/dnsrecon.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/dnsrecon
   [3]: https://asciinema.org/a/31190
   [4]: https://www.hackfun.org/usr/uploads/2016/10/789991485.gif

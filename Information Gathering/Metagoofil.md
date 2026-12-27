@@ -82,4 +82,4 @@ Starting to download 25 of them:
 
 
   [1]: http://www.edge-security.com/metagoofil.php
-  [2]: http://git.kali.org/gitweb/?p=packages/metagoofil.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/metagoofil

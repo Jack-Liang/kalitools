@@ -85,4 +85,4 @@ root@kali:~# ismtp -f smtp-ips.txt -e /usr/share/wordlists/metasploit/unix_users
 
 
   [1]: https://github.com/altjx/ipwn/
-  [2]: http://git.kali.org/gitweb/?p=packages/ismtp.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/ismtp

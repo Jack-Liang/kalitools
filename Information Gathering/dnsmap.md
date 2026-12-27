@@ -87,4 +87,4 @@ dnsmap 0.30 - DNS Network Mapper by pagvac (gnucitizen.org)
 ```
 
   [1]: http://code.google.com/p/dnsmap/
-  [2]: http://git.kali.org/gitweb/?p=packages/dnsmap.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/dnsmap

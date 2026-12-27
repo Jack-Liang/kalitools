@@ -180,5 +180,5 @@ Unable to connect: Socket Connect Error
 ```
 
   [1]: http://mor-pah.net/software/dmitry-deepmagic-information-gathering-tool/
-  [2]: http://git.kali.org/gitweb/?p=packages/dmitry.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/dmitry
   [3]: https://asciinema.org/a/31154

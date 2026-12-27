@@ -111,4 +111,4 @@ root@kali:~# golismero scan -i /root/port80.xml -o sub1-port80.html
 ```
 
   [1]: https://github.com/golismero/golismero
-  [2]: http://git.kali.org/gitweb/?p=packages/golismero.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/golismero

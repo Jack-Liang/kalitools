@@ -6,7 +6,7 @@ HexInject是一个多功能包注入和嗅探工具，它为用户提供了一�
 
 源地址：http://hexinject.sourceforge.net/
 
-[HexInject 主页](http://hexinject.sourceforge.net/) | [Kali HexInject 项目](http://git.kali.org/gitweb/?p=packages/hexinject.git;a=summary)
+[HexInject 主页](http://hexinject.sourceforge.net/) | [Kali HexInject 项目](https://gitlab.com/kalilinux/packages/hexinject)
 
 - 作者：Emanuele Acri
 

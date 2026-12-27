@@ -18,7 +18,7 @@ John Ripper Pro增加了对Windows NTLM（基于MD4）和Mac OS X 10.4+盐化SHA
 
 资料来源：http://www.openwall.com/john/doc/
 
-[John the Ripper主页](http://www.openwall.com/john/)|[Kali John the Ripper仓库](http://git.kali.org/gitweb/?p=packages/john.git;a=summary)
+[John the Ripper主页](http://www.openwall.com/john/)|[Kali John the Ripper仓库](https://gitlab.com/kalilinux/packages/john)
 
 -作者：Solar Designer
 -许可证：GPLv2
@@ -147,10 +147,10 @@ root@kali:~# unique -v -inp=allwords.txt uniques.txt
 Total lines read 6089 Unique lines written 5083
 ```
 
-@(标签)[passwords](http://tools.kali.org/tag/passwords)
+@(标签)[passwords](https://www.kali.org/tools/)
 ***
 ##相关文章
 
-[gpp-decrypt](http://tools.kali.org/password-attacks/gpp-decrypt)
-[WebScarab](http://tools.kali.org/web-applications/webscarab)
-[TrueCrack](http://tools.kali.org/password-attacks/truecrack)
+[gpp-decrypt](https://www.kali.org/tools/gpp-decrypt)
+[WebScarab](https://www.kali.org/tools/webscarab)
+[TrueCrack](https://www.kali.org/tools/truecrack)

@@ -3,7 +3,7 @@ FakeIKEd简称fiked，是一个假的IKE守护进程。它支持足够的标准�
 
 **资料来源**:http://www.roe.ch/FakeIKEd
 
-[fiked主页](http://www.roe.ch/FakeIKEd)|[Kali fiked Repo](http://git.kali.org/gitweb/?p=packages/fiked.git;a=summary)
+[fiked主页](http://www.roe.ch/FakeIKEd)|[Kali fiked Repo](https://gitlab.com/kalilinux/packages/fiked)
 
 - 作者：Daniel Roethlisberger
 - 许可证：GPLv2
@@ -29,4 +29,4 @@ root@kali：〜＃fiked -h
 ```
 root@kali:~#即将推出
 ```
-[原文链接](http://tools.kali.org/sniffingspoofing/fiked)
+[原文链接](https://www.kali.org/tools/fiked)

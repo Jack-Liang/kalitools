@@ -16,7 +16,7 @@
 
 源码：: [https://code.google.com/p/android-apktool/]( https://code.google.com/p/android-apktool/)
 
-[apktool 主页](https://code.google.com/p/android-apktool/) | [Kali apktool 仓库](http://git.kali.org/gitweb/?p=packages/apktool.git;a=summary)
+[apktool 主页](https://code.google.com/p/android-apktool/) | [Kali apktool 仓库](https://gitlab.com/kalilinux/packages/apktool)
 
 
  * 作者：Brut.alll

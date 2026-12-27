@@ -230,4 +230,4 @@ root@kali:~# firefox /root/.apt2/reports/reportGenHTML_shfrqjwgxs.html
 
 
   [1]: https://github.com/MooseDojo/apt2
-  [2]: http://git.kali.org/gitweb/?p=packages/apt2.git
+  [2]: https://gitlab.com/kalilinux/packages/apt2

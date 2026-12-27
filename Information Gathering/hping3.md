@@ -205,4 +205,4 @@ Hping3支持通过TCP/UDP/ICMP等包来进行文件传输。相当于借助TCP/U
 
 
   [1]: http://www.hping.org/
-  [2]: http://git.kali.org/gitweb/?p=packages/hping3.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/hping3

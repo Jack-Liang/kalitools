@@ -42,4 +42,4 @@ ident-user-enum v1.0 ( http://pentestmonkey.net/tools/ident-user-enum )
 
   [1]: https://asciinema.org/a/107704
   [2]: http://pentestmonkey.net/tools/user-enumeration/ident-user-enum
-  [3]: http://git.kali.org/gitweb/?p=packages/ident-user-enum.git
+  [3]: https://gitlab.com/kalilinux/packages/ident-user-enum

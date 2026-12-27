@@ -115,4 +115,4 @@ Now performing 2280 test(s)...
 
 
   [1]: http://ha.ckers.org/fierce/
-  [2]: http://git.kali.org/gitweb/?p=packages/fierce.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/fierce

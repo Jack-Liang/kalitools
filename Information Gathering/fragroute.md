@@ -79,4 +79,4 @@ ip-tracert: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 
   [1]: http://www.monkey.org/~dugsong/fragroute/
-  [2]: http://git.kali.org/gitweb/?p=packages/fragroute.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/fragroute

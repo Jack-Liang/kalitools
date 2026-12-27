@@ -101,4 +101,4 @@ DECIMAL     HEX         DESCRIPTION
 ```
 
   [1]: http://binwalk.org/
-  [2]: http://git.kali.org/gitweb/?p=packages/binwalk.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/binwalk

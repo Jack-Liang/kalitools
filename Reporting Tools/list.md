@@ -2,6 +2,6 @@
 
 |                       Reporting Tools                        |            |           |        |          |      |
 | :----------------------------------------------------------: | :--------: | :-------: | :----: | :------: | :--: |
-| [CaseFile](https://github.com/Jack-Liang/kalitools/blob/master/Reporting%20Tools/CaseFile.md) |  CutyCapt  | dos2unix  | Dradis | KeepNote |      |
+| [CaseFile](CaseFile.md) |  CutyCapt  | dos2unix  | Dradis | KeepNote |      |
 |                          MagicTree                           | Metagoofil | Nipper-ng | pipal  |          |      |
 

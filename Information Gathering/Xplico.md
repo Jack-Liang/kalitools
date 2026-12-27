@@ -2,7 +2,7 @@
 
 Xplico的目标是获取网络流量中的应用信息数据。例如，从pcap文件中，Xplico可以提取每个电子邮件（POP、IMAP和SMTP协议）、HTTP、VoIP呼叫（SIP、MGCP、H323）、FTP、TFTP等内容。 Xplico不是网络协议分析器。
 
-[Xplico首页](http://www.xplico.org/)| [Kali Xplico资源](http://git.kali.org/gitweb/?p=packages/xplico.git;a=summary)
+[Xplico首页](http://www.xplico.org/)| [Kali Xplico资源](https://gitlab.com/kalilinux/packages/xplico)
 
 - 作者：Gianluca Costa，Andre de Franceschi
 - 许可证：GPLv2
@@ -55,4 +55,4 @@ ppp: running: 0/0, subflow:0/0, tot pkt:0
 ip: running: 0/0, subflow:0/0, tot pkt:0
 ```
 
-原文链接：[http://tools.kali.org/information-gathering/xplico](http://tools.kali.org/information-gathering/xplico)
+原文链接：[https://www.kali.org/tools/xplico](https://www.kali.org/tools/xplico)

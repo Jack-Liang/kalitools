@@ -18,7 +18,7 @@ sqlmap是一个开源的渗透测试工具，它可以自动化检测和利用SQ
 
 资料来源:http://sqlmap.org/
 
-[sqlmap主页](http://sqlmap.org/) | [Kali sqlmap软件源](http://git.kali.org/gitweb/?p=packages/sqlmap.git;a=summary)
+[sqlmap主页](http://sqlmap.org/) | [Kali sqlmap软件源](https://gitlab.com/kalilinux/packages/sqlmap)
 
 - 作者:Bernardo Damele Assumpcao Guimaraes, Miroslav Stampar
 - 许可:GPLv2
@@ -119,7 +119,7 @@ root@kali:~# sqlmap -u "http://192.168.1.250/?p=1&forumaction=search" --dbs
 
 ```
 
-原文链接：https://tools.kali.org/vulnerability-analysis/sqlmap
+原文链接：https://www.kali.org/tools/sqlmap
 
 译者：[LaoK996](https://github.com/LaoK996)
 

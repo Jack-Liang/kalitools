@@ -17,7 +17,7 @@
 
 资料来源：https://code.google.com/p/theharvester/
 
-[theHarvester主页](https://code.google.com/p/theharvester/) | [Kali theHarvester资源](http://git.kali.org/gitweb/?p=packages/theharvester.git;a=summary)
+[theHarvester主页](https://code.google.com/p/theharvester/) | [Kali theHarvester资源](https://gitlab.com/kalilinux/packages/theharvester)
 
 - 作者：Christian Martorella
 - 许可证：GPLv2
@@ -88,4 +88,4 @@ root@kali:~# theharvester -d kali.org -l 500 -b google
         Searching 500 results...
 ```
 
-原文链接：[http://tools.kali.org/information-gathering/theharvester](http://tools.kali.org/information-gathering/theharvester)
+原文链接：[https://www.kali.org/tools/theharvester](https://www.kali.org/tools/theharvester)

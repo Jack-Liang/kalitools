@@ -48,4 +48,4 @@ root@kali:~# enumiax -d /usr/share/wordlists/metasploit/unix_users.txt 192.168.1
 
   [1]: http://blog.chinaunix.net/uid-7947787-id-3194117.html
   [2]: http://enumiax.sourceforge.net/
-  [3]: http://git.kali.org/gitweb/?p=packages/enumiax.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/enumiax

@@ -125,4 +125,4 @@ Use of uninitialized value $global_workgroup in concatenation (.) or string at .
 
 
   [1]: https://labs.portcullis.co.uk/tools/enum4linux/
-  [2]: http://git.kali.org/gitweb/?p=packages/enum4linux.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/enum4linux

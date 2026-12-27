@@ -241,4 +241,4 @@ Total email features found: 899
 
   [1]: http://digitalcorpora.org/downloads/bulk_extractor/BEUsersManual.pdf
   [2]: https://github.com/simsong/bulk_extractor/
-  [3]: http://git.kali.org/gitweb/?p=packages/bulk-extractor.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/bulk-extractor

@@ -67,4 +67,4 @@ fragrouter: frag-1: ordered 8-byte IP fragments
 
 
   [1]: http://www.anzen.com/research/nidsbench/fragrouter.html
-  [2]: http://git.kali.org/gitweb/?p=packages/fragrouter.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/fragrouter

@@ -16,7 +16,7 @@ dex2jar包含以下这些组件:
 - dex写入器[待发布]以和dex读取器相同的方式写入数据。
 
 原项目地址: https://github.com/pxb1988/dex2jar/
-dex2jar主页 | [Kali上的dex2jar项目](http://git.kali.org/gitweb/?p=packages/dex2jar.git;a=summary)
+dex2jar主页 | [Kali上的dex2jar项目](https://gitlab.com/kalilinux/packages/dex2jar)
 
 - 作者: Panxiaobo
 - 证书: Apache-2.0

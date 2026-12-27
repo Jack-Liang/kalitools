@@ -10,7 +10,7 @@ date: 2019-06-25 11:23:00
 smali/baksmali是针对Android的Java虚拟机环境dalvik使用的dex格式的编译/反汇编工具。它的语法大体上基于Jasmin/dedexer 的语法，并支持dex格式的全部功能(注释，调试信息，行信息等等)
 
 源地址: https://github.com/JesusFreke/smali
-[smali主页](http://baksmali.com/) | [Kali上的smali软件库](http://git.kali.org/gitweb/?p=packages/smali.git;a=summary)
+[smali主页](http://baksmali.com/) | [Kali上的smali软件库](https://gitlab.com/kalilinux/packages/smali)
 
 - 作者: Ben Gruver
 - 证书: BSD

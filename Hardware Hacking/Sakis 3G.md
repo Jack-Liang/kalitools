@@ -8,7 +8,7 @@ date: 2019-06-25 11:21:00
 -------------
 Sakis3G是一个调整过的，即装即用的shell脚本，理论而言可以在任意调制解调器与运营商之间建立3G连接。它可以自动地配置好你的调制解调器或蓝牙模块，甚至可以检测运营商配置。在其他措施都失败之后，可以考虑使用这个工具。
 
-~~Sakis3G主页~~ | [Kali上的Sakis3G软件库](http://git.kali.org/gitweb/?p=packages/sakis3g.git;a=summary)
+~~Sakis3G主页~~ | [Kali上的Sakis3G软件库](https://gitlab.com/kalilinux/packages/sakis3g)
 
 - 作者: Sakis Dimopoulos
 - 证书: GPLv2

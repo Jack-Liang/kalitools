@@ -64,4 +64,4 @@ Host:192.168.1.201, Username:Administrator, Password:BLANK
 
 
   [1]: http://labs.portcullis.co.uk/application/acccheck
-  [2]: http://git.kali.org/gitweb/?p=packages/acccheck.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/acccheck

@@ -11,7 +11,7 @@ apktool绝不是为了满足盗版和其他的非法之需，而是，可以像�
 	
 **资料来源**:https://code.google.com/p/android-apktool
 
-[apktool Homepage](http://code.google.com/p/android-apktool/)|[Kali apktool Repo](http://git.kali.org/gitweb/?p=packages/apktool.git;a=summary)
+[apktool Homepage](http://code.google.com/p/android-apktool/)|[Kali apktool Repo](https://gitlab.com/kalilinux/packages/apktool)
 
 - 作者：Brut.alll
 - 许可证：Apache-2.0

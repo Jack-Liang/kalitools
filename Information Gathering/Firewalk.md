@@ -86,4 +86,4 @@ root@kali:~# apt-get install firewalk
 
   [1]: http://www.enet.com.cn/article/2011/0411/A20110411847512.shtml
   [2]: http://packetfactory.openwall.net/projects/firewalk/
-  [3]: http://git.kali.org/gitweb/?p=packages/firewalk.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/firewalk

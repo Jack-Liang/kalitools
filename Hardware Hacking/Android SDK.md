@@ -8,7 +8,7 @@ date: 2019-06-25 11:13:00
 -------------
 Android SDK提供了开发，测试和调试Android应用所需的API库和开发者工具。
 
-[Android SDK主页](http://developer.android.com/index.html) | [Kali上的Android SDK库](http://git.kali.org/gitweb/?p=packages/android-sdk.git;a=summary)
+[Android SDK主页](http://developer.android.com/index.html) | [Kali上的Android SDK库](https://gitlab.com/kalilinux/packages/android-sdk)
 
 - 作者: Google
 - 证书: 其他(Other)

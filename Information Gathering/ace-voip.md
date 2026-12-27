@@ -9,7 +9,7 @@ ACE（自动公司枚举器）是一个简单而强大的VoIP公司目录枚举�
 
 **资料来源：** http://ucsniff.sourceforge.net/ace.html 
 
-[ace-voip主页](http://ucsniff.sourceforge.net/ace.html) | [Kali ace-voip Repo](http://git.kali.org/gitweb/?p=packages/ace-voip.git;a=summary)
+[ace-voip主页](http://ucsniff.sourceforge.net/ace.html) | [Kali ace-voip Repo](https://gitlab.com/kalilinux/packages/ace-voip)
 
 - 作者：Sipera VIPER实验室
 - 许可证：GPLv3
@@ -65,4 +65,4 @@ root@kali:~# 即将推出
 ---
 译者：Jack，校对：Jack, Sunnyelf
 
-原文链接https://tools.kali.org/information-gathering/ace-voip
+原文链接https://www.kali.org/tools/ace-voip

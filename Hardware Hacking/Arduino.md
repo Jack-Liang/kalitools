@@ -10,7 +10,7 @@ date: 2019-06-25 11:16:00
 Arduino是一个基于适应性强，用法简便的软件和硬件平台的开源电子开发平台。它主要面向艺术家，设计师，爱好者以及其他所有对创造交互式项目以及环境有兴趣的人。
 
 原项目地址: http://www.arduino.cc/
-[Arduino主页](http://www.arduino.cc/) | [Kali上的Arduino库](http://git.kali.org/gitweb/?p=packages/arduino.git;a=summary)
+[Arduino主页](http://www.arduino.cc/) | [Kali上的Arduino库](https://gitlab.com/kalilinux/packages/arduino)
 
 - 作者: Marc De Scheemaecker
 - 证书: ZLIB

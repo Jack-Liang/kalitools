@@ -66,6 +66,6 @@ root@kali:~# mv CookieCadger-1.08.jar /usr/bin/
 推荐Cookie Cadger官方说明文档：[An Auditing Tool for Wi-Fi or Wired Ethernet Connections][4]
 
   [1]: https://www.cookiecadger.com/
-  [2]: http://git.kali.org/gitweb/?p=packages/cookie-cadger.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/cookie-cadger
   [3]: https://www.hackfun.org/usr/uploads/2016/10/4222776969.png
   [4]: https://www.cookiecadger.com/wp-content/uploads/Cookie%20Cadger.pdf

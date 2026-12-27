@@ -126,4 +126,4 @@ amap v5.4 finished at 2016-10-18 14:25:57
 
 
   [1]: http://www.thc.org/thc-amap/
-  [2]: http://git.kali.org/gitweb/?p=packages/amap.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/amap

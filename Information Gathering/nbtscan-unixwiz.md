@@ -66,5 +66,5 @@ root@kali:~# nbtscan-unixwiz -f 192.168.0.38
 
 
   [1]: http://unixwiz.net/tools/nbtscan.html
-  [2]: http://git.kali.org/gitweb/?p=packages/nbtscan-unixwiz.git;a=tree;h=refs/heads/kali/master;hb=refs/heads/kali/master
+  [2]: https://gitlab.com/kalilinux/packages/nbtscan-unixwiz
   [3]: https://asciinema.org/a/104243

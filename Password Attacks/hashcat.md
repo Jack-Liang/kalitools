@@ -5,7 +5,7 @@ hashcat是世界上最快、最先进的密码恢复工具，支持五种独特�
 
 资料来源：https://github.com/hashcat/hashcat/
 
-[hashcat主页](https://hashcat.net/hashcat/) | [Kali hashcat软件源](http://git.kali.org/gitweb/?p=packages/hashcat.git)
+[hashcat主页](https://hashcat.net/hashcat/) | [Kali hashcat软件源](https://gitlab.com/kalilinux/packages/hashcat)
 
 - 作者：atom
 - 许可：Expat
@@ -513,7 +513,7 @@ HWMon.Dev.#1.....: N/A
 [s]tatus [p]ause [r]esume [b]ypass [c]heckpoint [q]uit =>
 ```
 
-原文链接：https://tools.kali.org/password-attacks/hashcat
+原文链接：https://www.kali.org/tools/hashcat
 
 译者：[LaoK996](https://github.com/LaoK996)
 

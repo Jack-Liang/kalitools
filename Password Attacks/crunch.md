@@ -4,8 +4,8 @@
 ************
 Crunch是一款词表（字典）生成器，您可以在其中生成指定标准字符集或指定的字符集。Crunch可以产生所有可能的排列和组合。
 [crunch 主页](https://sourceforge.net/projects/crunch-wordlist/)
-[Kali crunch仓库](https://git.kali.org/gitweb/?p=packages/crunch.git;a=summary)
-[资料来源](https：//sourceforge.net/projects/crunch-wordlist//)
+[Kali crunch仓库](https://gitlab.com/kalilinux/packages/crunch)
+[资料来源](https://sourceforge.net/projects/crunch-wordlist/)
 作者：bofh28
 许可：GPLv2
 ### 特征

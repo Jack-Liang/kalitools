@@ -4,7 +4,7 @@ TLSSLed是一个Linux shell脚本，其目的是评估目标SSL/TLS（HTTPS）We
 
 资料来源：http://www.taddong.com/en/lab.html
 
-[TLSSLed首页](http://www.taddong.com/en/lab.html) | [Kali TLSSLed资源](http://git.kali.org/gitweb/?p=packages/tlssled.git;a=summary)
+[TLSSLed首页](http://www.taddong.com/en/lab.html) | [Kali TLSSLed资源](https://gitlab.com/kalilinux/packages/tlssled)
 
 - 作者：Raul Siles，Taddong SL
 - 许可证：GPLv3
@@ -56,4 +56,4 @@ root@kali:~# tlssled 192.168.1.1 443
     [-] 测试空密码...
 ```
 
-原文链接：[http://tools.kali.org/information-gathering/tlssled](http://tools.kali.org/information-gathering/tlssled)
+原文链接：[https://www.kali.org/tools/tlssled](https://www.kali.org/tools/tlssled)

@@ -74,4 +74,4 @@ Waiting for a CDP packet...
 
   [1]: https://en.wikipedia.org/wiki/Cisco_Discovery_Protocol
   [2]: https://github.com/Zapotek/cdpsnarf
-  [3]: http://git.kali.org/gitweb/?p=packages/cdpsnarf.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/cdpsnarf

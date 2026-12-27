@@ -10,7 +10,7 @@ WOL-E是一套利用计算机“网络唤醒”（Wake on LAN--WOL）功能的�
 
 资料来源：[https://code.google.com/p/wol-e/](https://code.google.com/p/wol-e/)
 
-[WOL-E首页](http://code.google.com/p/wol-e/)| [Kali WOL-E资源](http://git.kali.org/gitweb/?p=packages/wol-e.git;a=summary)
+[WOL-E首页](http://code.google.com/p/wol-e/)| [Kali WOL-E资源](https://gitlab.com/kalilinux/packages/wol-e)
 
 - 作者：Nathaniel Carew
 - 许可证：GPLv3    
@@ -69,4 +69,4 @@ root@kali:~# wol-e -f
     [*] Apple device detected: de:ad:be:ef:46:32 192.168.1.12. saving to AppleTargets.txt
 ```    
 
-原文链接：[http://tools.kali.org/information-gathering/wol-e](http://tools.kali.org/information-gathering/wol-e)
+原文链接：[https://www.kali.org/tools/wol-e](https://www.kali.org/tools/wol-e)

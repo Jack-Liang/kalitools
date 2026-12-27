@@ -2,7 +2,7 @@
 
 这个Perl脚本程序会列出所有使用Apache UserDir模块中的用户名
 
-[apache-users首页](https://labs.portcullis.co.uk/) | [Kali apache-users仓库](http://git.kali.org/gitweb/?p=packages/apache-users.git;a=summary)
+[apache-users首页](https://labs.portcullis.co.uk/) | [Kali apache-users仓库](https://gitlab.com/kalilinux/packages/apache-users)
 
 作者: Andy@Portcullis
 

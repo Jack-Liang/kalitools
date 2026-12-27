@@ -8,7 +8,7 @@ IPv6和许多其他功能。您可以在下面找到每个功能和参考用途�
 
 资料来源：http://thesprawl.org/projects/dnschef/ 
 
-[DNSChef主页](http://thesprawl.org/projects/dnschef/)|[ Kali DNSChef Repo](http://git.kali.org/gitweb/?p=packages/dnschef.git;a=summary)
+[DNSChef主页](http://thesprawl.org/projects/dnschef/)|[ Kali DNSChef Repo](https://gitlab.com/kalilinux/packages/dnschef)
 
 - **作者：iphelix**
 - **许可证：GPLv3**
@@ -85,5 +85,5 @@ root @ kali：〜＃dnschef
 [*]未指定参数，以完全代理模式运行
 ```
 
-[原文链接](http://tools.kali.org/sniffingspoofing/dnschef)
+[原文链接](https://www.kali.org/tools/dnschef)
 

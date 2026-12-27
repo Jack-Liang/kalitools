@@ -4,7 +4,7 @@ Burp Suite是用于执行Web应用程序安全测试的集成平台。 其各种
 
 资料来源：http://portswigger.net/burp/
 
-[Burp Suite首页](http://portswigger.net/) | [Kali Burp Suite资源](http://git.kali.org/gitweb/?p=packages/burpsuite.git;a=summary)
+[Burp Suite首页](http://portswigger.net/) | [Kali Burp Suite资源](https://gitlab.com/kalilinux/packages/burpsuite)
 
 - 作者：PortSwigger
 - 许可证：商业
@@ -19,6 +19,6 @@ Web应用程序安全测试工具。
 root@kali:~# burpsuite
 ```
 ![Image](http://tools.kali.org/wp-content/uploads/2014/02/burp.png)
-原文链接：[http://tools.kali.org/web-applications/burpsuite](http://tools.kali.org/web-applications/burpsuite)
+原文链接：[https://www.kali.org/tools/burpsuite](https://www.kali.org/tools/burpsuite)
 
 译者：LaoK996    校对：

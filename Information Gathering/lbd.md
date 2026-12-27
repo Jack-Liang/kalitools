@@ -48,4 +48,4 @@ FOUND
 
   [1]: https://asciinema.org/a/32257
   [2]: http://ge.mine.nu/code/lbd
-  [3]: http://git.kali.org/gitweb/?p=packages/lbd.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/lbd

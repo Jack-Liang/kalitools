@@ -6,7 +6,7 @@ Burp让您完全控制，让您结合先进的手动技术与先进的自动化�
 
 资料来源：http://portswigger.net/burp/
 
-[Burp Suite 主页](http://portswigger.net/) | [Burp Suite 主页](http://git.kali.org/gitweb/?p=packages/burpsuite.git;a=summary/)
+[Burp Suite 主页](http://portswigger.net/) | [Burp Suite 主页](https://gitlab.com/kalilinux/packages/burpsuite)
 
 - 作者：PortSwigger
 

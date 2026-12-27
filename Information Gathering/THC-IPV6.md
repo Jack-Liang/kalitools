@@ -4,7 +4,7 @@
 
 资料来源：https：//www.thc.org/thc-ipv6/
 
-[THC-IPV6主页](https://www.thc.org/thc-ipv6/) | [Kali THC-IPV6资源](http://git.kali.org/gitweb/?p=packages/thc-ipv6.git;a=summary)
+[THC-IPV6主页](https://www.thc.org/thc-ipv6/) | [Kali THC-IPV6资源](https://gitlab.com/kalilinux/packages/thc-ipv6)
 
 - 作者：The Hacker’s Choice
 - 许可证：AGPLv3
@@ -826,4 +826,4 @@ Estimated time to completion: 1 to 2 minutes
 www.example.com. => 2606:2800:220:6d:26bf:1447:1097:aa7
 ```
 
-原文链接:[http://tools.kali.org/information-gathering/thc-ipv6](http://tools.kali.org/information-gathering/thc-ipv6)
+原文链接:[https://www.kali.org/tools/thc-ipv6](https://www.kali.org/tools/thc-ipv6)

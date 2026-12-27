@@ -79,4 +79,4 @@ root@kali:~# braa public@192.168.1.215:.1.3.6.*
 
   [1]: http://www.cnblogs.com/aspx-net/p/3554044.html
   [2]: http://s-tech.elsat.net.pl/
-  [3]: http://git.kali.org/gitweb/?p=packages/braa.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/braa

@@ -20,7 +20,7 @@ Wireshark具有丰富的功能集，包括以下内容：
 
 资料来源：http://www.wireshark.org/about.html
 
-[Wireshark主页](http://www.wireshark.org/)| [Kali Wireshark资源](http://git.kali.org/gitweb/?p=packages/wireshark.git;a=summary)
+[Wireshark主页](http://www.wireshark.org/)| [Kali Wireshark资源](https://gitlab.com/kalilinux/packages/wireshark)
 
 - 作者：Gerald Combs和贡献者
 - 许可证：GPLv2
@@ -194,4 +194,4 @@ root@kali:~# wireshark
 ```
 ![Image](http://tools.kali.org/wp-content/uploads/2014/02/wireshark.png)
 
-原文链接：[http://tools.kali.org/information-gathering/wireshark](http://tools.kali.org/information-gathering/wireshark)
+原文链接：[https://www.kali.org/tools/wireshark](https://www.kali.org/tools/wireshark)

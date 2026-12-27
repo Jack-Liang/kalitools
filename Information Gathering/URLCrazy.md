@@ -14,7 +14,7 @@
 
 资料来源：http://www.morningstarsecurity.com/research/urlcrazy
 
-[URLCrazy首页](http://www.morningstarsecurity.com/research/urlcrazy) | [Kali URLCrazy资源](http://git.kali.org/gitweb/?p=packages/urlcrazy.git;a=summary)
+[URLCrazy首页](http://www.morningstarsecurity.com/research/urlcrazy) | [Kali URLCrazy资源](https://gitlab.com/kalilinux/packages/urlcrazy)
 
 - 作者：Andrew Horton
 - 许可证：Non-commercial
@@ -66,4 +66,4 @@ Character Omission     exampl.com      ?     com
 Character Omission     example.cm      ?     cm
 Character Omission     exaple.com      ?     com
 ```
-原文链接：[http://tools.kali.org/information-gathering/urlcrazy](http://tools.kali.org/information-gathering/urlcrazy)
+原文链接：[https://www.kali.org/tools/urlcrazy](https://www.kali.org/tools/urlcrazy)

@@ -64,7 +64,7 @@ Maltego可以为我做什么？
 
 
   [1]: http://paterva.com/
-  [2]: http://git.kali.org/gitweb/?p=packages/maltego-teeth.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/maltego-teeth
   [3]: http://pan.baidu.com/s/15GxR4
   [4]: http://www.freebuf.com/articles/system/58096.html
   [5]: http://wifibeta.com/2012-03/thread-675-1-1.html

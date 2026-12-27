@@ -108,7 +108,7 @@ masscan --open --banners --readscan <filename> -oX <savefile>
 
   [1]: https://asciinema.org/a/31820
   [2]: https://github.com/robertdavidgraham/masscan
-  [3]: http://git.kali.org/gitweb/?p=packages/masscan.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/masscan
   [4]: http://www.freebuf.com/sectool/112583.html
   [5]: http://blog.csdn.net/isinstance/article/details/50466194
   [6]: http://www.91ri.org/10800.html

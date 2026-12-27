@@ -4,7 +4,7 @@
 
 资料来源：http://www.digininja.org/projects/twofi.php
 
-[twofi主页](http://www.digininja.org/projects/twofi.php) | [Kali twofi资源](http://git.kali.org/gitweb/?p=packages/twofi.git;a=summary)
+[twofi主页](http://www.digininja.org/projects/twofi.php) | [Kali twofi资源](https://gitlab.com/kalilinux/packages/twofi)
 
 - 作者：Robin Wood
 - 许可：Creative Commons Attribution-Share Alike 2.0
@@ -27,4 +27,4 @@ twofi - Twitter Words Of Interest
 --verbose，-v：         显示详细信息
 ```
 
-原文链接：http://tools.kali.org/information-gathering/twofi(http://tools.kali.org/information-gathering/twofi)
+原文链接：https://www.kali.org/tools/twofi(https://www.kali.org/tools/twofi)

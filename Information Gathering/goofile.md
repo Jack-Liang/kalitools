@@ -83,4 +83,4 @@ docs.kali.org/pdf/articles/kali-linux-live-usb-install-en.pdf
 
   [1]: https://asciinema.org/a/31264
   [2]: http://code.google.com/p/goofile/
-  [3]: http://git.kali.org/gitweb/?p=packages/goofile.git;a=summary
+  [3]: https://gitlab.com/kalilinux/packages/goofile

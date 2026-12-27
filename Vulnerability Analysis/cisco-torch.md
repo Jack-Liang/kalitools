@@ -111,4 +111,4 @@ WWW-Authenticate: Basic realm="level_15_access"
 
 
   [1]: http://www.hackingciscoexposed.com/?link=tools
-  [2]: http://git.kali.org/gitweb/?p=packages/cisco-torch.git;a=summary%22
+  [2]: https://gitlab.com/kalilinux/packages/cisco-torch

@@ -179,4 +179,4 @@ nginx
 
 
   [1]: http://dotdotpwn.blogspot.ca/
-  [2]: http://git.kali.org/gitweb/?p=packages/dotdotpwn.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/dotdotpwn

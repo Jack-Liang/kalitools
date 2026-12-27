@@ -59,4 +59,4 @@ BAD: All zone transfer attempts of www.harvard.edu. failed!
 现在大多都没有域传送的漏洞了，这个工具现在比较鸡肋。
 
   [1]: http://sourceforge.net/projects/dnswalk/
-  [2]: http://tools.kali.org/information-gathering/dnswalk
+  [2]: https://www.kali.org/tools/dnswalk

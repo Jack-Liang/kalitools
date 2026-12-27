@@ -52,6 +52,6 @@ root@kali:~# ghost-phisher
 
 
   [1]: https://code.google.com/p/ghost-phisher/
-  [2]: http://git.kali.org/gitweb/?p=packages/ghost-phisher.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/ghost-phisher
   [3]: https://www.youtube.com/watch?v=QpMZXp1NryE
   [4]: https://www.hackfun.org/usr/uploads/2016/10/690577029.gif

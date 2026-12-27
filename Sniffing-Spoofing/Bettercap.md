@@ -6,7 +6,7 @@ Bettercap是一款适用于网络攻击和监控的瑞士军刀。这是一个�
 
 [Lynis 主页](https://www.bettercap.org/)
 
-[Kali Bettercap仓库](https://git.kali.org/gitweb/?p=packages/bettercap.git;a=summary)
+[Kali Bettercap仓库](https://gitlab.com/kalilinux/packages/bettercap)
 
 [资料来源](https://github.com/bettercap/bettercap)
 

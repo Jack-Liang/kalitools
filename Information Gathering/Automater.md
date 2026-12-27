@@ -129,4 +129,4 @@ test Generated
 
 
   [1]: http://www.tekdefense.com/automater/
-  [2]: http://git.kali.org/gitweb/?p=packages/automater.git;a=summary
+  [2]: https://gitlab.com/kalilinux/packages/automater
